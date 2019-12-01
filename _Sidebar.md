@@ -2,8 +2,8 @@
 ## Development
 * [Introduction](Introduction-to-Development)
 * [Setting Up a Development Environment](Setting-Up-a-Development-Environment)
-* [The Structure of a Sterling UI App](The-Structure-of-a-Sterling-UI-App)
-* [Creating a Custom Sterling App](Creating-a-Custom-Sterling-UI-App)
+* [Structure of Sterling UI](Structure-of-Sterling-UI)
+* [Customizing Sterling UI](Customizing-Sterling-UI)
 * [Generic Views]()
   * [Graph View]()
   * [Table View]()
