@@ -1,6 +1,7 @@
 [Home](#home)
 
 ### Development
-[Introduction](introduction)
+[Introduction](Development:-Introduction)
 
 ### Usage
+[Introduction](Usage:-Introduction)
