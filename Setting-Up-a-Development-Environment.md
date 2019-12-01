@@ -42,11 +42,12 @@ the next Alloy solution).
 
 During development, however, the Sterling UI web pages are served from a
 separate server (one that is created when you run the `npm start` command) so
-that we can have nice development features like live reloading. When this server
-receives an API request from Sterling UI (such as the user requesting the next
-Alloy solution), it won't know what to do.
+that we can have nice development features like live reloading. As a result,
+requests sent out by Sterling UI are received by this server rather than the
+Sterling server. Because there is no communication with Sterling, there will
+be no data to visualize in Sterling UI.
 
-So, in order to allow Sterling UI and Sterling to communicate during development,
+So, in order to allow Sterling and Sterling UI to communicate during development,
 we need to establish the development server as a 
 [proxy](https://create-react-app.dev/docs/proxying-api-requests-in-development/).
 Essentially what this means is that the development server acts as a middle-man.
