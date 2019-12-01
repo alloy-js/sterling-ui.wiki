@@ -57,7 +57,9 @@ when it receives a request from Sterling, it will forward it to Sterling UI.
 
 Sterling UI is served through port 3000, and will forward requests that it does
 not recognize to port 4000. To change this port, simply modify the `proxy`
-variable in the [package.json](package.json) file.
+variable in the 
+[package.json](https://github.com/alloy-js/sterling-ui/blob/master/package.json)
+file.
 
 Finally, the current Sterling implementation simply chooses a random available
 port through which to serve the Sterling UI and API requests, and so during
