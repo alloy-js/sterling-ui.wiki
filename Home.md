@@ -3,6 +3,6 @@ Sterling is a web-based visualization for Alloy, providing more customizable vis
 This wiki is divided in to two sections, development and usage. The development section is for developers who wish to create custom builds of Sterling, and the usage section is for users who want to learn how to use Sterling.
 
 * Development
-  * Introduction
+  * [Introduction](Introduction-to-Development)
 * Usage
-  * Introduction
+  * [Introduction](Introduction-to-Usage)
