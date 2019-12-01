@@ -5,5 +5,6 @@ This wiki is divided in to two sections, development and usage. The development 
 * Development
   * [Introduction](Introduction-to-Development)
   * [Setting Up a Development Environment](Setting-Up-a-Development-Environment)
+  * [The Structure of a Sterling UI App](The-Structure-of-a-Sterling-UI-App)
 * Usage
   * [Introduction](Introduction-to-Usage)
