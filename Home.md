@@ -4,5 +4,6 @@ This wiki is divided in to two sections, development and usage. The development 
 
 * Development
   * [Introduction](Introduction-to-Development)
+  * [Setting Up a Development Environment](Setting-Up-a-Development-Environment)
 * Usage
   * [Introduction](Introduction-to-Usage)
