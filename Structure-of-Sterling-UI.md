@@ -1,1 +1,1 @@
-Hi.
+![Sterling Class Diagram](https://i.imgur.com/rs4Cjgo.png)
