@@ -24,3 +24,20 @@ refer to Sterling, this is what we're talking about.
 right now, and is where the entire web-browser user interface is created. In
 this documentation, when we refer to the Sterling UI, this is what we're talking
 about.
+
+# Technology Stack
+
+Sterling UI is built on the shoulders of giants. The major players, and the ones
+with which you'll need to be familiar in order to develop Sterling UI are:
+* [TypeScript](https://www.typescriptlang.org/): A typed superset of JavaScript
+* [React](https://reactjs.org/): A JavaScript library for building user interfaces
+
+If you are unfamiliar with either, I highly recommend these tutorials:
+* [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
+* [Tutorial: Intro to React](https://reactjs.org/tutorial/tutorial.html)
+* [React Main Concepts](https://reactjs.org/docs/hello-world.html): These pages from the React website contain the answer to just about any question you'll ever have about React, and are very well written with plenty of examples.
+
+The generic views as well as the Alloy views make use of a number of JavaScript libraries as well:
+* [D3](https://d3js.org/): Data Driven Documents
+* [Dagre.js](https://github.com/dagrejs/dagre): Directed graph layout for JavaScript
+
