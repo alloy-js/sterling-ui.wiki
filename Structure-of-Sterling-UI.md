@@ -2,7 +2,7 @@ The following simplified class diagram gives a general description of how a Ster
 
 [![Sterling Class Diagram](https://i.imgur.com/XhO4zDL.png)](https://i.imgur.com/XhO4zDL.png)
 
-A Sterling UI app consists of three main pieces: (1) a connection to a data provider such as Alloy, (2) a navigation bar that displays available views, and (3) some number of views, each of which is capable of displaying the current data in some way. Let's briefly discuss each of these pieces.
+A Sterling UI app consists of three main elements: (1) a data provider, (2) a navigation bar, and (3) a set of views. A data provider, such as Alloy, is an external tool that provides data for Sterling to visualize. A navigation bar is a component that resides at the top of the user interface and is always visible to the user. It allows the user to navigate between views. Views are components, typically consisting of a sidebar and a stage, that are used to render data that comes from the data provider. At any given time, only a single view is visible to the user.
 
 ## Data Provider
 
