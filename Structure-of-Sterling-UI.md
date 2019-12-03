@@ -33,7 +33,7 @@ abstract class SterlingConnection {
 
 }
 ```
-A Sterling UI app has a single data provider that all components (the navigation bar and all views) have access to. This allows developers to implement custom components, such as the [`AlloyNavbar`](https://github.com/alloy-js/sterling-ui/blob/master/src/views/alloy/AlloyNavbar.tsx) which is capable of displaying the command used to generate the current instance as well as request the next solution.
+A Sterling UI app has a single data provider that all components (the navigation bar and all views) have access to. This allows developers to implement custom components, such as the [`AlloyNavbar`](https://github.com/alloy-js/sterling-ui/blob/master/src/views/alloy/AlloyNavbar.tsx), which is capable of displaying the command used to generate the current instance as well as request the next solution.
 
 To see how a connection with Alloy is established (using WebSockets) refer to [`AlloyConnection.ts`](https://github.com/alloy-js/sterling-ui/blob/master/src/alloy/AlloyConnection.ts)
 
