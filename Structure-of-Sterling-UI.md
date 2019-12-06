@@ -6,7 +6,7 @@ A Sterling UI app consists of three main elements: (1) a data provider, (2) a na
 
 ## Data Provider
 
-Sterling UI uses a simple publish-subscribe pattern to communicate with an external tool that is providing data for it to visualize. In the Sterling ecosystem, the `SterlingConnection` abstract class acts as the intermediary with which Sterling UI communicates. Any class that extends this class can be used as a data provider in Sterling.
+Sterling UI uses a simple publish-subscribe pattern to communicate with an external tool that provides data for it to visualize. In the Sterling ecosystem, the `SterlingConnection` abstract class acts as the intermediary with which Sterling UI communicates. Any class that extends this class can be used as a data provider in Sterling.
 
 ```typescript
 abstract class SterlingConnection {
@@ -33,7 +33,9 @@ abstract class SterlingConnection {
 
 }
 ```
-A Sterling UI app has a single data provider that all components (the navigation bar and all views) have access to. This allows developers to implement custom components, such as the [`AlloyNavbar`](https://github.com/alloy-js/sterling-ui/blob/master/src/views/alloy/AlloyNavbar.tsx), which is capable of displaying the command used to generate the current instance as well as request the next solution.
+The only event that Sterling explicitly listens for is the `instance` event. This is reflective of Sterling's origins as a visualizer for Alloy, which generates instances (static sets of relations). Regardless of _what_ data comes attached to an `instance` event, that data will be optionally transformed (more on this later) and sent to each of the views.
+
+A Sterling UI app has a single data provider that all components (the navigation bar and all views) have access to. This allows developers to implement custom components, such as the [`AlloyNavbar`](https://github.com/alloy-js/sterling-ui/blob/master/src/views/alloy/AlloyNavbar.tsx), which is capable of displaying the command used to generate the current instance as well as request the next solution, or `AlloyEvaluator` (coming soon), which is used to run Alloy commands in the context of the current instance and visualize the results.
 
 To see how a connection with Alloy is established (using WebSockets) refer to [`AlloyConnection.ts`](https://github.com/alloy-js/sterling-ui/blob/master/src/alloy/AlloyConnection.ts)
 
