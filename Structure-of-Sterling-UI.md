@@ -41,4 +41,12 @@ To see how a connection with Alloy is established (using WebSockets) refer to [`
 
 ## Navigation Bar
 
+The navigation bar is a React component that resides at the top of the user interface, providing the user with buttons that can be used to switch between views. The most basic navigation bar, [`SterlingNavbar`](https://github.com/alloy-js/sterling-ui/blob/master/src/views/SterlingNavbar.tsx), provides these buttons and nothing more. 
+
+Custom navigation bars are easily created using React's powerful composition model. The navigation bar used with Alloy, [`AlloyNavbar`](https://github.com/alloy-js/sterling-ui/blob/master/src/views/alloy/AlloyNavbar.tsx), adds a few helpful features that are specific to Alloy.
+
+![The navigation bar used with Alloy](https://i.imgur.com/qFIDpo5.png)
+
+This navigation bar adds a label showing the command that was used to generate the currently visible instance as well as a button that allows the user to request the next solution from Alloy. Additionally, the color of the button reflects the status of the connection with Alloy, green indicating that a connection is established and red indicating that the connection has been lost.
+
 ## Views
