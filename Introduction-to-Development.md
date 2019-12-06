@@ -31,6 +31,7 @@ Sterling UI is built on the shoulders of giants. The major players, and the ones
 with which you'll need to be familiar in order to develop Sterling UI are:
 * [TypeScript](https://www.typescriptlang.org/): A typed superset of JavaScript
 * [React](https://reactjs.org/): A JavaScript library for building user interfaces
+* [Blueprint](https://blueprintjs.com/): A React-based UI toolkit for the web
 
 If you are unfamiliar with either, I highly recommend these tutorials:
 * [TypeScript in 5 minutes](https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html)
